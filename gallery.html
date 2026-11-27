@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beyond Academics | Shagun Barkodia</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding-top: 10px;
+            background: #ffffff;
+            color: #000000;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        /* Black and red top rectangle */
+
+        body::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(
+                to right,
+                #000000 77%,
+                #961515 77%
+            );
+        }
+
+        /* Container */
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        /* Typography */
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            color: #000000;
+        }
+
+        a {
+            color: #000000;
+            text-underline-offset: 4px;
+        }
+
+        /* Header */
+
+        header {
+            padding-top: 65px;
+            padding-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            letter-spacing: -1.5px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 17px;
+            color: #000000;
+        }
+
+        /* Navigation */
+
+        nav {
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #dddddd;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 32px;
+            padding: 18px 0;
+        }
+
+        nav a {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #000000;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+        }
+
+        /* Beyond Academics */
+
+        .beyond-page {
+            padding: 45px 0;
+        }
+
+        h2 {
+            font-size: 28px;
+            letter-spacing: -0.6px;
+            margin: 0 0 18px;
+        }
+
+        .beyond-page p {
+            margin: 0 0 16px;
+        }
+
+        /* Masonry Gallery */
+
+        .gallery {
+            column-count: 5;
+            column-gap: 10px;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .gallery-item {
+            display: inline-block;
+            width: 100%;
+            margin: 0 0 10px;
+            break-inside: avoid;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Footer */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding: 25px 0 40px;
+            font-size: 13px;
+            color: #000000;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 1000px) {
+            .gallery {
+                column-count: 4;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .gallery {
+                column-count: 3;
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                padding-top: 35px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 12px 20px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .gallery {
+                column-count: 2;
+                column-gap: 8px;
+            }
+
+            .gallery-item {
+                margin-bottom: 8px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header id="home">
+        <h1>Shagun Barkodia</h1>
+        <p>Environmental Sciences | Atmospheric Research</p>
+    </header>
+
+    <nav>
+        <a href="d-1.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="gallery.html" aria-current="page">Beyond Academics</a>
+        <a href="cv.pdf">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="beyond-page">
+
+        <h2>Beyond Academics</h2>
+
+        <p>
+            Presented below is a rather unscientific collection of my life beyond academics.
+            My curiosity isn't restricted to science.
+            You'll often find me experimenting with food,
+            my hair, and sometimes even my social settings.
+            I love trying new things, simply to see what happens.
+        </p>
+
+        <p>
+            I'm a spontaneous person with a soft spot for adventure.
+            Some of my favourite experiences have come from
+            plans that weren't really plans to begin with.
+        </p>
+
+        <p>
+            I enjoy gardening, skating, baking, and occasionally
+            getting creative with art. I love meeting new people,
+            listening to their stories.
+        </p>
+
+        <p>
+            I'm also quite fond of horror films, web series,
+            and reading about human psychology. Amidst all of
+            this, I try to live consciously and make environmentally
+            responsible choices wherever I can.
+        </p>
+
+        <p>
+            And then there's Dhawal, my best friend and my favourite companion in all sorts of adventures,
+            planned or otherwise. You'll spot him in some of the photographs below, usually with his eyes closed.
+            Apparently, keeping his eyes open for a photograph is an adventure in itself. 
+            
+        </p>
+
+        <!-- Masonry Gallery -->
+
+        <div class="gallery">
+
+            <figure class="gallery-item">
+                <img src="gallery/20230910_151658.jpg"
+                     alt="Gallery photograph 1" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20231025_122151.jpg"
+                     alt="Gallery photograph 2" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20231025_131847.jpg"
+                     alt="Gallery photograph 3" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20241008_203815.jpg"
+                     alt="Gallery photograph 4" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20241226_142855.jpg"
+                     alt="Gallery photograph 5" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20250703_141829.jpg"
+                     alt="Gallery photograph 6" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20250815_224319.jpg"
+                     alt="Gallery photograph 7" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20251004_152324.jpg"
+                     alt="Gallery photograph 8" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20251101_210809.jpg"
+                     alt="Gallery photograph 9" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20251102_122213.jpg"
+                     alt="Gallery photograph 10" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/20261123_082338.jpg"
+                     alt="Gallery photograph 11" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20230525-WA0034.jpg"
+                     alt="Gallery photograph 12" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20230725-WA0023.jpeg"
+                     alt="Gallery photograph 13" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20240115-WA0051.jpg"
+                     alt="Gallery photograph 14" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20240811-WA0010.jpg"
+                     alt="Gallery photograph 15" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20250925-WA0002.jpeg"
+                     alt="Gallery photograph 16" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20261007-WA0007.jpg"
+                     alt="Gallery photograph 17" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20261103-WA0020.jpg"
+                     alt="Gallery photograph 18" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG-20261103-WA0022.jpg"
+                     alt="Gallery photograph 19" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_20251101_212604228_HDR.jpg"
+                     alt="Gallery photograph 20" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_20260209_123845485.jpg"
+                     alt="Gallery photograph 21" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_20260209_123910302.jpg"
+                     alt="Gallery photograph 22" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_2465-01.jpeg"
+                     alt="Gallery photograph 23" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_3490.jpeg"
+                     alt="Gallery photograph 24" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_5169.jpeg"
+                     alt="Gallery photograph 25" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_7142.jpeg"
+                     alt="Gallery photograph 26" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_9643.jpeg"
+                     alt="Gallery photograph 27" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/IMG_9960.jpeg"
+                     alt="Gallery photograph 28" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/Screenshot_20261127_144222_Photos.jpg"
+                     alt="Gallery photograph 29" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/Screenshot_20261127_144306_Photos.jpg"
+                     alt="Gallery photograph 30" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/Snapchat-99401416.jpg"
+                     alt="Gallery photograph 31" loading="lazy">
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="gallery/WhatsApp%20Image%202026-06-26%20at%2021.48.20.jpeg"
+                     alt="Gallery photograph 32" loading="lazy">
+            </figure>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 Shagun Barkodia
+    </footer>
+
+</div>
+
+</body>
+</html>

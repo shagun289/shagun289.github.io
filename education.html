@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shagun Barkodia</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #333333;
+            font-family: Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        /* Header */
+
+        header {
+            padding-top: 65px;
+            padding-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            font-weight: 500;
+            letter-spacing: -1.5px;
+            color: #171717;
+            margin: 0;
+        }
+
+        header p {
+            margin: 4px 0;
+            color: #555555;
+            font-size: 17px;
+        }
+
+        /* Navigation */
+
+        nav {
+            border-top: 1px solid #171717;
+            border-bottom: 1px solid #dddddd;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 32px;
+            padding: 18px 0;
+        }
+
+        nav a {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #171717;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+        }
+
+        /* Main layout */
+
+        .layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 55px;
+            padding: 50px 0;
+            align-items: start;
+        }
+
+        /* Sidebar */
+
+        .portrait {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            
+            display: block;
+        }
+
+        .sidebar h3 {
+            font-size: 15px;
+            margin: 25px 0 5px;
+            color: #171717;
+        }
+
+        .sidebar p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        a {
+            color: #171717;
+            text-underline-offset: 4px;
+        }
+
+        /* Main content */
+
+        section {
+            margin-bottom: 45px;
+            scroll-margin-top: 25px;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 500;
+            letter-spacing: -0.6px;
+            color: #171717;
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            font-weight: 500;
+            color: #171717;
+        }
+
+        section p {
+            margin: 0 0 16px;
+        }
+
+        .research-title {
+            font-size: 19px;
+            color: #171717;
+            font-weight: 500;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* Footer */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding: 25px 0 40px;
+            font-size: 13px;
+            color: #777777;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                padding-top: 35px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 12px 20px;
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+                padding-top: 30px;
+            }
+
+            .portrait {
+                max-width: 220px;
+            }
+        }
+
+
+
+        body, header h1, header p, nav a,
+        h2, h3, p, a, li, footer, .research-title {
+        color: #000000;
+        }
+
+        body {
+        margin: 0;
+        padding-top: 10px;
+        }
+
+        body::before {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 15px;
+        background: linear-gradient(
+        to right,
+        #000000 77%,
+        
+        
+        #961515 77%
+        );
+        }
+
+
+
+
+        body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        }
+
+        nav a {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        .education-page {
+        padding: 45px 0;
+        }
+
+        .education-entry {
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid #dddddd;
+        }
+
+        .education-entry:last-child {
+        border-bottom: none;
+        }
+
+        .education-entry h3 {
+        font-size: 23px;
+        margin-bottom: 10px;
+        }
+
+        .education-entry p {
+        margin: 5px 0;
+        }
+        .education-page {
+        padding: 45px 0;
+        }
+
+        .education-entry {
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid #dddddd;
+        }
+
+        .education-entry:last-child {
+        border-bottom: none;
+        }
+
+        .education-entry h3 {
+        font-size: 23px;
+        margin-bottom: 10px;
+        }
+
+        .education-entry p {
+        margin: 5px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header id="home">
+        <h1>Shagun Barkodia</h1>
+        <p>Environmental Sciences | Atmospheric Research</p>
+    </header>
+
+     <nav>
+         <a href="d-1.html">Home</a>
+         <a href="education.html">Education</a>
+         <a href="research.html">Research</a>
+         <a href="experience.html">Experience</a>
+         <a href="gallery.html">Beyond Academics</a>
+         <a href="cv.pdf">CV</a>
+         <a href="contact.html">Contact</a>
+     </nav> 
+
+    <main class="education-page">
+
+    <h2>Education</h2>
+
+    <section class="education-entry">
+
+        <h3>Indian Institute of Science Education and Research Bhopal (IISER Bhopal)</h3>
+
+        <p>2022 – 2027 (Expected)</p>
+
+        <p>
+            BS-MS Dual Degree<br>
+            Major in Environmental Sciences<br>
+            Department of Earth and Environmental Sciences
+        </p>
+
+    </section>
+
+    <section class="education-entry">
+
+        <h3>Ajanta Public School</h3>
+
+        <p>Sector 31, Gurugram, Haryana, India</p>
+
+        <p>
+            Senior Secondary Education<br>
+            Physics, Chemistry and Mathematics (PCM)
+        </p>
+
+    </section>
+
+</main>
+
+       
+  
+
+    <footer>
+        © 2026 Shagun Barkodia
+    </footer>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
