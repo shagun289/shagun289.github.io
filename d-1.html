@@ -7,27 +7,59 @@
     <title>Shagun Barkodia</title>
 
     <style>
+
         * {
             box-sizing: border-box;
         }
 
         html {
             scroll-behavior: smooth;
+            background: #ffffff;
         }
 
         body {
             margin: 0;
+            padding-top: 10px;
             background: #ffffff;
-            color: #333333;
-            font-family: Helvetica, Arial, sans-serif;
+            color: #000000;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
             font-size: 16px;
             line-height: 1.75;
         }
+
+        /* Black and red top rectangle */
+
+        body::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(
+                to right,
+                #000000 77%,
+                #961515 77%
+            );
+        }
+
+        /* Container */
 
         .container {
             max-width: 1150px;
             margin: auto;
             padding: 0 40px;
+        }
+
+        /* Typography */
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            color: #000000;
+        }
+
+        a {
+            color: #000000;
+            text-underline-offset: 4px;
         }
 
         /* Header */
@@ -39,22 +71,20 @@
 
         header h1 {
             font-size: 44px;
-            font-weight: 500;
             letter-spacing: -1.5px;
-            color: #171717;
             margin: 0;
         }
 
         header p {
             margin: 4px 0;
-            color: #555555;
             font-size: 17px;
+            color: #000000;
         }
 
         /* Navigation */
 
         nav {
-            border-top: 1px solid #171717;
+            border-top: 1px solid #000000;
             border-bottom: 1px solid #dddddd;
             display: flex;
             flex-wrap: wrap;
@@ -63,12 +93,13 @@
         }
 
         nav a {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
             font-size: 13px;
             font-weight: 600;
             letter-spacing: 0.8px;
             text-transform: uppercase;
             text-decoration: none;
-            color: #171717;
+            color: #000000;
         }
 
         nav a:hover {
@@ -92,14 +123,13 @@
             width: 100%;
             aspect-ratio: 3 / 4;
             object-fit: cover;
-            
             display: block;
         }
 
         .sidebar h3 {
             font-size: 15px;
             margin: 25px 0 5px;
-            color: #171717;
+            color: #000000;
         }
 
         .sidebar p {
@@ -107,9 +137,14 @@
             font-size: 14px;
         }
 
-        a {
-            color: #171717;
-            text-underline-offset: 4px;
+        /* Contact information */
+
+        .contact-links p {
+            margin: 5px 0;
+        }
+
+        .contact-links a {
+            overflow-wrap: anywhere;
         }
 
         /* Main content */
@@ -121,15 +156,8 @@
 
         h2 {
             font-size: 28px;
-            font-weight: 500;
             letter-spacing: -0.6px;
-            color: #171717;
             margin: 0 0 18px;
-        }
-
-        h3 {
-            font-weight: 500;
-            color: #171717;
         }
 
         section p {
@@ -138,7 +166,7 @@
 
         .research-title {
             font-size: 19px;
-            color: #171717;
+            color: #000000;
             font-weight: 500;
         }
 
@@ -152,12 +180,13 @@
             border-top: 1px solid #dddddd;
             padding: 25px 0 40px;
             font-size: 13px;
-            color: #777777;
+            color: #000000;
         }
 
         /* Mobile layout */
 
         @media (max-width: 700px) {
+
             .container {
                 padding: 0 24px;
             }
@@ -183,56 +212,8 @@
             .portrait {
                 max-width: 220px;
             }
+
         }
-
-
-
-        body, header h1, header p, nav a,
-        h2, h3, p, a, li, footer, .research-title {
-        color: #000000;
-        }
-
-        body {
-        margin: 0;
-        padding-top: 10px;
-        }
-
-        body::before {
-        content: "";
-        display: block;
-        width: 100%;
-        height: 15px;
-        background: linear-gradient(
-        to right,
-        #000000 77%,
-        
-        
-        #961515 77%
-        );
-        }
-
-
-
-
-        body {
-        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        }
-
-        h1, h2, h3 {
-        font-family: Georgia, "Times New Roman", serif;
-        font-weight: 400;
-        }
-
-        nav a {
-        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        }
-
-        
-       
-
-
-
-
 
     </style>
 </head>
@@ -242,27 +223,42 @@
 <div class="container">
 
     <header id="home">
+
         <h1>Shagun Barkodia</h1>
-        <p>Environmental Sciences | Atmospheric Research</p>
+
+        <p>
+            Environmental Sciences | Atmospheric Research
+        </p>
+
     </header>
 
-     <nav>
-         <a href="d-1.html">Home</a>
-         <a href="education.html">Education</a>
-         <a href="research.html">Research</a>
-         <a href="experience.html">Experience</a>
-         <a href="gallery.html">Beyond Academics</a>
-         <a href="cv.pdf">CV</a>
-         <a href="contact.html">Contact</a>
-     </nav> 
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="d-1.html" aria-current="page">Home</a>
+
+        <a href="education.html">Education</a>
+
+        <a href="experience.html">Experience</a>
+
+        <a href="gallery.html">Beyond Academics</a>
+
+    </nav>
+
 
     <div class="layout">
+
+
+        <!-- SIDEBAR -->
 
         <aside class="sidebar">
 
             <img src="IMG_4892 2.jpeg"
                  alt="Shagun Barkodia"
                  class="portrait">
+
 
             <h3>Affiliation</h3>
 
@@ -273,52 +269,93 @@
                 and Research Bhopal
             </p>
 
+
             <h3>Location</h3>
+
             <p>Bhopal, India</p>
 
-            <h3>Curriculum Vitae</h3>
-            <p><a href="cv.pdf">Download CV (PDF)</a></p>
+
+            <h3>Contact</h3>
+
+            <div class="contact-links">
+
+                <p>
+                    <a href="mailto:shagun22@iiserb.ac.in">
+                        shagun22@iiserb.ac.in
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://github.com/shagun289"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </p>
+
+            </div>
 
         </aside>
 
+
+        <!-- MAIN CONTENT -->
+
         <main>
 
+
+            <!-- ABOUT -->
+
             <section id="about">
+
                 <h2>About</h2>
 
                 <p>
                     Hey, I'm Shagun, and I like clouds.
                     I used to simply admire how pretty they were and
-                    somehow fell into the trap of studying them. 
-                    Turns out, they're a lot more complicated than they look. Which works out rather well, because 
+                    somehow fell into the trap of studying them.
+                    Turns out, they're a lot more complicated than
+                    they look. Which works out rather well, because
                     I'm someone who enjoys unravelling things.
-                    To me, research is a bit like peeling an onion. Every layer you peel reveals another,
-                    and every answer leads to another question. Somehow, the more you know, 
+                    To me, research is a bit like peeling an onion.
+                    Every layer you peel reveals another,
+                    and every answer leads to another question.
+                    Somehow, the more you know,
                     the more you realise how little you know.
                     And that's precisely what makes it interesting.
                 </p>
 
                 <p>
-                    At the moment, I'm particularly fascinated by ice clouds. I study contrails, a little bit of cirrus, and the rather complicated relationship between aerosols and clouds. For something so tiny, aerosols certainly know how to complicate things.
+                    At the moment, I'm particularly fascinated
+                    by ice clouds. I study contrails, a little bit
+                    of cirrus, and the rather complicated relationship
+                    between aerosols and clouds. For something so tiny,
+                    aerosols certainly know how to complicate things.
+                </p>
 
-                </p>    
-                    
-                    
-                    
                 <p>
-                   I'd love to peel a few more layers and explore how ice forms in the atmosphere, how tiny aerosol particles influence its formation, and what happens at the microscopic scale that eventually shapes the clouds we see.
+                    I'd love to peel a few more layers and explore
+                    how ice forms in the atmosphere, how tiny
+                    aerosol particles influence its formation,
+                    and what happens at the microscopic scale
+                    that eventually shapes the clouds we see.
 
-                    Who knew that something as seemingly simple as frozen water could have an entire field of research dedicated to it?
+                    Who knew that something as seemingly simple
+                    as frozen water could have an entire field
+                    of research dedicated to it?
 
                     Also, snowflakes are ridiculously beautiful.
                 </p>
 
                 <p>
-                     When I'm not thinking about clouds, I'm probably
-                     thinking about food. Evidence can be found under
-                      <a href="gallery.html">Beyond Academics</a>.
-             </p>
+                    When I'm not thinking about clouds, I'm probably
+                    thinking about food. Evidence can be found under
+                    <a href="gallery.html">Beyond Academics</a>.
+                </p>
+
             </section>
+
+
+            <!-- RESEARCH -->
 
             <section id="research">
 
@@ -335,9 +372,13 @@
 
                 <p>
                     Supervised by
-                    <a href="https://home.iiserb.ac.in/~ramyasr/pages/Ramya%20sunder%20raman.html">
+
+                    <a href="https://home.iiserb.ac.in/~ramyasr/pages/Ramya%20sunder%20raman.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Prof. Ramya Sunder Raman
                     </a>
+
                 </p>
 
                 <p>
@@ -360,13 +401,12 @@
 
             </section>
 
-           
-
-          
-
         </main>
 
     </div>
+
+
+    <!-- FOOTER -->
 
     <footer>
         © 2026 Shagun Barkodia
@@ -376,8 +416,3 @@
 
 </body>
 </html>
-
-
-
-
-
