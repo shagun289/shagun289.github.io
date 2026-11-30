@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Experience | Shagun Barkodia</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding-top: 10px;
+            background: #ffffff;
+            color: #000000;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        /* Black and red top rectangle */
+
+        body::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(
+                to right,
+                #000000 77%,
+                #961515 77%
+            );
+        }
+
+        /* Container */
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        /* Typography */
+
+        h1, h2, h3, h4 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            color: #000000;
+        }
+
+        a {
+            color: #000000;
+            text-underline-offset: 4px;
+        }
+
+        /* Header */
+
+        header {
+            padding-top: 65px;
+            padding-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            letter-spacing: -1.5px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 17px;
+            color: #000000;
+        }
+
+        /* Navigation */
+
+        nav {
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #dddddd;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 32px;
+            padding: 18px 0;
+        }
+
+        nav a {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #000000;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+        }
+
+        /* Experience page */
+
+        .experience-page {
+            padding: 45px 0;
+        }
+
+        h2 {
+            font-size: 28px;
+            letter-spacing: -0.6px;
+            margin: 0 0 30px;
+        }
+
+        h3 {
+            font-size: 24px;
+            margin: 0 0 25px;
+        }
+
+        h4 {
+            font-size: 21px;
+            margin: 0 0 8px;
+        }
+
+        .experience-section {
+            margin-bottom: 45px;
+        }
+
+        .experience-entry {
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        .experience-entry p {
+            margin: 5px 0 10px;
+        }
+
+        .entry-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 20px;
+        }
+
+        .date {
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .position {
+            font-weight: 500;
+        }
+
+        .supervisor {
+            font-size: 14px;
+        }
+
+        .description {
+            margin-top: 12px !important;
+        }
+
+        /* Positions of responsibility */
+
+        .responsibility {
+            margin-bottom: 22px;
+        }
+
+        .responsibility p {
+            margin: 3px 0;
+        }
+
+        /* Footer */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding: 25px 0 40px;
+            font-size: 13px;
+            color: #000000;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 700px) {
+
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                padding-top: 35px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 12px 20px;
+            }
+
+            .entry-heading {
+                display: block;
+            }
+
+            .date {
+                display: block;
+                white-space: normal;
+                margin-bottom: 8px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header id="home">
+
+        <h1>Shagun Barkodia</h1>
+
+        <p>
+            Environmental Sciences | Atmospheric Research
+        </p>
+
+    </header>
+
+    <nav>
+        <a href="d-1.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html" aria-current="page">Experience</a>
+        <a href="gallery.html">Beyond Academics</a>
+        <a href="cv.pdf">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="experience-page">
+
+        <h2>Experience</h2>
+
+        <!-- CONFERENCES AND WORKSHOPS -->
+
+        <section class="experience-section">
+
+            <h3>Conferences &amp; Workshops</h3>
+
+            <article class="experience-entry">
+
+                <div class="entry-heading">
+
+                    <h4>National Workshop on Climate Change</h4>
+
+                    <span class="date">
+                        3–5 October 2026
+                    </span>
+
+                </div>
+
+                <p>
+                    <em>
+                        Atmospheric Aerosols, Clouds and Climate
+                        Extremes: From Air Pollution to Weather
+                        and Climate Impacts
+                    </em>
+                </p>
+
+                <p>Ladakh, India</p>
+
+                <p class="description">
+
+                    A collaborative initiative between the
+
+                    <a href="https://www.linkedin.com/in/center-for-atmospheric-and-climate-sciences-cacs-at-iit-madras-43aaa7273/"
+                       target="_blank" rel="noopener noreferrer">
+
+                        Center for Atmospheric and Climate
+                        Sciences (CACS) at IIT Madras
+
+                    </a>,
+
+                    Sindhu Central University (SCU), and the
+
+                    <strong>
+                        IIT Madras–Max Planck Centre (MAC–AIR).
+                    </strong>
+
+                </p>
+
+                <p>
+                    Participated in scientific discussions on
+                    atmospheric aerosols, cloud processes,
+                    climate extremes and their implications
+                    for weather and climate.
+                </p>
+
+                <p>
+
+                    <a href="https://www.sindhucu.ac.in/Announcement/22"
+                       target="_blank" rel="noopener noreferrer">
+
+                        Workshop announcement
+
+                    </a>
+
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- RESEARCH AND PROFESSIONAL EXPERIENCE -->
+
+        <section class="experience-section">
+
+            <h3>Research &amp; Professional Experience</h3>
+
+
+            <!-- ZERO CARBON ONE -->
+
+            <article class="experience-entry">
+
+                <div class="entry-heading">
+
+                    <h4>Zero Carbon One</h4>
+
+                    <span class="date">
+                        May – July 2025
+                    </span>
+
+                </div>
+
+                <p class="position">
+                    Business Development and Climate Strategy Intern
+                </p>
+
+                <p class="supervisor">
+                    Supervisor: Abhinav Kaushal
+                </p>
+
+                <p class="description">
+
+                    Explored the business and practical aspects
+                    of carbon accounting software through
+                    client outreach, lead generation and
+                    communication of sustainability solutions.
+                    I also gained exposure to client onboarding
+                    and the challenges associated with the
+                    adoption of carbon management tools.
+
+                </p>
+
+            </article>
+
+
+            <!-- IICSR -->
+
+            <article class="experience-entry">
+
+                <div class="entry-heading">
+
+                    <h4>IICSR</h4>
+
+                    <span class="date">
+                        December 2024 – February 2025
+                    </span>
+
+                </div>
+
+                <p class="position">
+                    Sustainability Research Intern
+                </p>
+
+                <p class="supervisor">
+                    Supervisor: Harsha Saxena
+                </p>
+
+                <p class="description">
+
+                    Contributed to sustainability research
+                    and documentation aligned with
+                    Environmental, Social and Governance
+                    (ESG) principles. My work involved
+                    reviewing sustainability reporting
+                    standards, regulatory frameworks
+                    and corporate environmental disclosures.
+
+                </p>
+
+            </article>
+
+
+            <!-- DURHAM UNIVERSITY -->
+
+            <article class="experience-entry">
+
+                <div class="entry-heading">
+
+                    <h4>Durham University (Remote)</h4>
+
+                    <span class="date">
+                        June – July 2024
+                    </span>
+
+                </div>
+
+                <p class="position">
+                    Academic Research Exposure
+                </p>
+
+                <p class="supervisor">
+                    Supervisor: Shubham Tiwari
+                </p>
+
+                <p class="description">
+
+                    Gained introductory exposure to
+                    hydrological systems modelling and
+                    watershed-scale environmental assessment.
+                    I explored different modelling approaches
+                    used to understand environmental
+                    variability.
+
+                </p>
+
+            </article>
+
+
+            <!-- ICMR NIREH -->
+
+            <article class="experience-entry">
+
+                <div class="entry-heading">
+
+                    <h4>
+                        ICMR–National Institute for Research
+                        in Environmental Health (NIREH)
+                    </h4>
+
+                    <span class="date">
+                        May – June 2024
+                    </span>
+
+                </div>
+
+                <p class="position">
+                    Research Intern
+                </p>
+
+                <p class="supervisor">
+                    Supervisor: Dr. Vishal Diwan
+                </p>
+
+                <p class="description">
+
+                    Investigated interactions between
+                    emerging environmental contaminants
+                    and heterogeneous waste matrices.
+                    My work involved exploring contaminant
+                    transport pathways, environmental
+                    persistence and the potential risks
+                    associated with material–pollutant
+                    interactions in disposal environments.
+
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- POSITIONS OF RESPONSIBILITY -->
+
+        <section class="experience-section">
+
+            <h3>Positions of Responsibility</h3>
+
+            <div class="responsibility">
+
+                <div class="entry-heading">
+
+                    <p>
+                        <strong>Coordinator</strong>
+                    </p>
+
+                    <span class="date">2024</span>
+
+                </div>
+
+                <p>
+                    Earth and Environmental Science Club,
+                    IISER Bhopal
+                </p>
+
+            </div>
+
+
+            <div class="responsibility">
+
+                <div class="entry-heading">
+
+                    <p>
+                        <strong>Coordinator</strong>
+                    </p>
+
+                    <span class="date">2023–2024</span>
+
+                </div>
+
+                <p>
+                    Environment and Social Initiative Council,
+                    IISER Bhopal
+                </p>
+
+            </div>
+
+
+            <div class="responsibility">
+
+                <div class="entry-heading">
+
+                    <p>
+                        <strong>Core Committee Member</strong>
+                    </p>
+
+                    <span class="date">2023–2024</span>
+
+                </div>
+
+                <p>
+                    Science Council, IISER Bhopal
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Shagun Barkodia
+    </footer>
+
+</div>
+
+</body>
+</html>
