@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Cloud Radar | Shagun Barkodia</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding-top: 10px;
+            background: #ffffff;
+            color: #000000;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        body::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(
+                to right,
+                #000000 77%,
+                #961515 77%
+            );
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        /* TYPOGRAPHY */
+
+        h1, h2, h3, h4 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            color: #000000;
+        }
+
+        a {
+            color: #000000;
+            text-underline-offset: 4px;
+        }
+
+        a:hover {
+            color: #961515;
+        }
+
+        /* HEADER */
+
+        header {
+            padding-top: 65px;
+            padding-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            letter-spacing: -1.5px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 17px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #dddddd;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 32px;
+            padding: 18px 0;
+        }
+
+        nav a {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #000000;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+        }
+
+        nav a[aria-current="page"] {
+            color: #961515;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            padding: 45px 0;
+        }
+
+        h2 {
+            font-size: 34px;
+            letter-spacing: -0.7px;
+            line-height: 1.3;
+            margin: 0 0 12px;
+        }
+
+        h3 {
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0 0 18px;
+        }
+
+        p {
+            margin: 0 0 18px;
+        }
+
+        .project-meta {
+            color: #666666;
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+
+        .text-content {
+            max-width: 850px;
+        }
+
+        section {
+            margin-bottom: 52px;
+        }
+
+        .section-divider {
+            border-top: 1px solid #dddddd;
+            padding-top: 35px;
+        }
+
+        /* RESEARCH QUESTION */
+
+        blockquote {
+            margin: 30px 0;
+            padding: 5px 0 5px 25px;
+            border-left: 3px solid #961515;
+            font-family: Georgia, serif;
+            font-size: 21px;
+            line-height: 1.6;
+            max-width: 850px;
+        }
+
+        /* TABLES */
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 25px 0;
+        }
+
+        table {
+            width: 100%;
+            max-width: 850px;
+            border-collapse: collapse;
+            font-size: 15px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 1px solid #dddddd;
+            vertical-align: top;
+        }
+
+        th {
+            background: #f5f5f5;
+            font-weight: 600;
+            border-top: 1px solid #000000;
+        }
+
+        /* SCIENTIFIC FIGURES */
+
+        figure {
+            margin: 30px 0;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            cursor: zoom-in;
+            transition: opacity 0.2s ease;
+        }
+
+        figure img:hover {
+            opacity: 0.92;
+        }
+
+        figcaption {
+            font-size: 14px;
+            line-height: 1.65;
+            color: #505050;
+            margin-top: 15px;
+            max-width: 950px;
+        }
+
+        .figure-note {
+            font-size: 13px;
+            color: #666666;
+            font-style: italic;
+        }
+
+        /* REFERENCES */
+
+        .references {
+            font-size: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .references li {
+            margin-bottom: 15px;
+            padding-left: 5px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding: 25px 0 35px;
+            font-size: 14px;
+            color: #555555;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                padding-top: 35px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 12px 20px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            h3 {
+                font-size: 23px;
+            }
+
+            blockquote {
+                font-size: 19px;
+            }
+
+            th, td {
+                padding: 10px 8px;
+                font-size: 14px;
+            }
+
+            section {
+                margin-bottom: 40px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <header id="home">
+
+        <h1>Shagun Barkodia</h1>
+
+        <p>
+            Environmental Sciences | Atmospheric Research
+        </p>
+
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="d-1.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="plot-twist.html" aria-current="page"> Academic Plot Twists </a>
+        <a href="cloud-radar.html" aria-current="page">
+            Cloud Radar
+        </a>
+        <a href="gallery.html">Beyond Academics</a>
+    </nav>
+
+    <main>
+
+        <!-- PROJECT TITLE -->
+
+        <h2>Exploring Doppler Cloud Radar</h2>
+
+        <p class="project-meta">
+            Independent learning project &nbsp;|&nbsp; December 2026
+        </p>
+
+        <!-- MOTIVATION -->
+
+        <section class="text-content">
+
+            <h3>How it started</h3>
+
+            <p>
+                Most of my experience with observing clouds has
+                involved looking at them from above, through
+                satellite observations. I became curious about
+                what I could learn by looking at them from the
+                other direction.
+            </p>
+
+            <p>
+                While exploring doctoral research opportunities
+                at Leipzig University, I came across the use of
+                Doppler cloud radar in studying cloud microphysics.
+                Having never worked with cloud radar observations
+                before, I thought to explore the technique and explore a bit. 
+            </p>
+
+            <p>
+                With publicly available observations from the
+                ACTRIS Cloudnet data portal and a little Python,
+                I set out to understand what radar measurements
+                could tell me about the vertical structure of
+                an ice cloud.
+            </p>
+
+
+            <p style="font-style: italic;
+               color: #555555;
+               font-size: 15px;
+               margin: 25px 0;">
+ 
+               A little disclaimer before my interpretations come under the radar. This is my first
+               attempt at working with cloud radar observations,
+               an exercise I undertook purely out of curiosity and
+               to familiarise myself with a technique that was new
+               to me. The interpretations presented here reflect
+               my current understanding, and I may have overlooked
+               a few things along the way. I would genuinely
+               appreciate any corrections, suggestions or alternative
+               interpretations. After all, that is rather the point
+               of this exercise.
+
+            </p>
+
+            <blockquote>
+                How do radar reflectivity, Doppler velocity and
+                spectral width vary vertically within an ice cloud,
+                and does the relationship between reflectivity and
+                Doppler velocity change with altitude?
+            </blockquote>
+
+        </section>
+
+        <!-- DATA AND METHODS -->
+
+        <section class="section-divider">
+
+            <h3>Data and methodology</h3>
+
+            <div class="text-content">
+
+                <p>
+                    I used ground-based observations from a
+                    94 GHz W-band Doppler cloud radar located in
+                    Leipzig, Germany. The observations were obtained
+                    from the
+
+                    <a href="https://cloudnet.fmi.fi/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        ACTRIS Cloudnet data portal</a>.
+
+                    I selected a 90-minute period characterised by
+                    continuous ice detection and no detected rain.
+                </p>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Measurement site</td>
+                            <td>Leipzig, Germany</td>
+                        </tr>
+
+                        <tr>
+                            <td>Observation date</td>
+                            <td>6 January 2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>Observation period</td>
+                            <td>03:30–05:00 UTC</td>
+                        </tr>
+
+                        <tr>
+                            <td>Instrument</td>
+                            <td>RPG-FMCW-94</td>
+                        </tr>
+
+                        <tr>
+                            <td>Radar frequency</td>
+                            <td>94 GHz</td>
+                        </tr>
+
+                        <tr>
+                            <td>Analysis height</td>
+                            <td>4–10 km above ground level</td>
+                        </tr>
+
+                        <tr>
+                            <td>Temporal resolution</td>
+                            <td>30 seconds</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cloudnet products</td>
+                            <td>Categorize and Classification</td>
+                        </tr>
+
+                        <tr>
+                            <td>Radar profiles</td>
+                            <td>180</td>
+                        </tr>
+
+                        <tr>
+                            <td>Valid ice observations</td>
+                            <td>17,798 time–height grid points</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="text-content">
+
+                <p>
+                    I processed the NetCDF files using Python,
+                    primarily working with xarray, NumPy, SciPy
+                    and Matplotlib. Measurement heights were
+                    converted to height above ground level by
+                    subtracting the station elevation of 126 m.
+                </p>
+
+                <p>
+                    Using the Cloudnet target classification,
+                    I retained observations classified as ice
+                    particles. I excluded mixed-phase regions,
+                    rain-affected profiles and observations that
+                    failed the selected radar detection and
+                    attenuation criteria.
+                </p>
+
+                <p>
+                    The quality-control procedure retained
+                    17,798 of the 17,819 ice-classified grid
+                    points, corresponding to 99.88% of the
+                    initial ice observations.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FIGURE 1 -->
+
+        <section class="section-divider">
+
+            <h3>What did the radar observe?</h3>
+
+            <div class="text-content">
+
+                <p>
+                    I began by examining three radar measurements:
+                    reflectivity, mean Doppler velocity and
+                    Doppler spectral width. Together, these
+                    describe the strength of the radar echo,
+                    the radial motion of the scattering particles
+                    and the spread of their measured velocities.
+                </p>
+
+                <p class="figure-note">
+                    Click any figure to view it at full resolution.
+                </p>
+
+            </div>
+
+            <figure>
+
+                <a href="cloud-radar/Figure_01_Time_Height.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        src="cloud-radar/Figure_01_Time_Height.png"
+                        alt="Time–height cross sections of radar
+                        reflectivity, mean Doppler velocity and
+                        spectral width over Leipzig">
+                </a>
+
+                <figcaption>
+                    <strong>Figure 1.</strong>
+                    Time–height cross sections of (a) radar
+                    reflectivity factor, (b) mean Doppler velocity
+                    and (c) Doppler spectral width on 6 January
+                    2025. White regions represent masked or
+                    unavailable observations.
+                </figcaption>
+
+            </figure>
+
+            <div class="text-content">
+
+                <p>
+                    The radar observations showed a vertically
+                    extensive ice cloud with considerable variation
+                    in reflectivity. Stronger radar echoes were
+                    generally observed in the lower portions of
+                    the cloud, while weaker echoes characterised
+                    the upper portions.
+                </p>
+
+                <p>
+                    Doppler velocities were predominantly negative,
+                    indicating motion towards the ground-based
+                    radar. Localised regions of enhanced spectral
+                    width were also visible, particularly around
+                    7–8 km during the early part of the event.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FIGURE 2 -->
+
+        <section class="section-divider">
+
+            <h3>How did these properties vary with height?</h3>
+
+            <div class="text-content">
+
+                <p>
+                    To quantify the vertical patterns observed in
+                    Figure 1, I calculated the median and
+                    interquartile range of each radar variable
+                    at individual height levels and retained
+                    levels containing at least 20 valid
+                    observations.
+                </p>
+
+            </div>
+
+            <figure>
+
+                <a href="cloud-radar/Figure_02_Vertical_Profiles.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        src="cloud-radar/Figure_02_Vertical_Profiles.png"
+                        alt="Median vertical profiles of reflectivity,
+                        Doppler velocity and spectral width"
+                        loading="lazy">
+
+                </a>
+
+                <figcaption>
+                    <strong>Figure 2.</strong>
+                    Vertical profiles of radar reflectivity,
+                    mean Doppler velocity and spectral width.
+                    Solid lines represent the median and shaded
+                    regions indicate the 25th–75th percentile
+                    range at each height.
+                </figcaption>
+
+            </figure>
+
+            <div class="text-content">
+
+                <p>
+                    Median reflectivity increased from approximately
+                    −28 dBZ at 9.5 km to approximately 3 dBZ
+                    near 5.5 km, before decreasing towards the
+                    lowest sampled altitudes.
+                </p>
+
+                <p>
+                    Meanwhile, the magnitude of downward Doppler
+                    velocity generally increased with decreasing
+                    altitude, reaching approximately 1.2 m/s
+                    near 4 km.
+                </p>
+
+                <p>
+                    These patterns are consistent with changes in
+                    ice particle properties and sedimentation.
+                    However, the different behaviour of
+                    reflectivity and Doppler velocity below
+                    approximately 5.5 km prompted me to examine
+                    their relationship more closely.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FIGURE 3 -->
+
+        <section class="section-divider">
+
+            <h3>Do stronger radar echoes imply faster downward motion?</h3>
+
+            <div class="text-content">
+
+                <p>
+                    I examined the relationship between radar
+                    reflectivity and mean Doppler velocity using
+                    Spearman's rank correlation coefficient.
+                    Since both variables exhibited vertical
+                    gradients, I also examined their relationship
+                    separately within three altitude ranges.
+                </p>
+
+            </div>
+
+            <figure>
+
+                <a href="cloud-radar/Figure_03_Reflectivity_Velocity.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        src="cloud-radar/Figure_03_Reflectivity_Velocity.png"
+                        alt="Relationship between radar reflectivity
+                        and Doppler velocity across three altitude ranges"
+                        loading="lazy">
+
+                </a>
+
+                <figcaption>
+                    <strong>Figure 3.</strong>
+                    (a) Reflectivity and Doppler velocity observations
+                    coloured by height. (b) Median Doppler velocity
+                    within 2 dBZ reflectivity bins for three
+                    altitude ranges. Shading represents the
+                    interquartile range. Each displayed bin
+                    contains at least 30 observations.
+                </figcaption>
+
+            </figure>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Altitude range</th>
+                            <th>Spearman's ρ</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>4–10 km (overall)</td>
+                            <td>−0.68</td>
+                        </tr>
+
+                        <tr>
+                            <td>4–6 km</td>
+                            <td>+0.05</td>
+                        </tr>
+
+                        <tr>
+                            <td>6–8 km</td>
+                            <td>−0.58</td>
+                        </tr>
+
+                        <tr>
+                            <td>8–10 km</td>
+                            <td>−0.55</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="text-content">
+
+                <p>
+                    Across the entire observation window, stronger
+                    reflectivity was generally associated with
+                    more negative Doppler velocities.
+                </p>
+
+                <p>
+                    The interesting part was
+                    how this relationship changed with altitude.
+                    Within the 4–6 km layer, Doppler velocity
+                    remained relatively stable despite considerable
+                    variation in reflectivity. The monotonic
+                    association was negligible in this layer.
+                </p>
+
+                <p>
+                    This highlighted the importance of examining
+                    vertical structure when interpreting an
+                    overall statistical relationship.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- LEARNING -->
+
+        <section class="section-divider">
+
+            <div class="text-content">
+
+                <h3>What I learnt</h3>
+
+                <p>
+                    Before this exercise, my experience with
+                    atmospheric observations was largely centred
+                    around satellite remote sensing and
+                    atmospheric reanalysis. Working with cloud
+                    radar introduced me to a different way of
+                    observing the atmosphere.
+                </p>
+
+                <p>
+                    I learnt how to interpret radar moments,
+                    work with Cloudnet classification products,
+                    apply measurement quality flags and examine
+                    the vertical structure of an ice cloud.
+                </p>
+
+                <p>
+                    Perhaps my biggest takeaway was understanding
+                    how much care is needed when connecting an
+                    observed radar signal to a microphysical
+                    process.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- LIMITATIONS -->
+
+        <section class="section-divider">
+
+            <div class="text-content">
+
+                <h3>Limitations</h3>
+
+                <p>
+                    This exercise examines a single 90-minute
+                    cloud event. The observations cannot be
+                    generalised to ice clouds across different
+                    atmospheric conditions.
+                </p>
+
+                <p>
+                    Doppler velocity contains contributions from
+                    both particle sedimentation and atmospheric
+                    motion. Reflectivity is influenced by particle
+                    size, concentration, shape and scattering
+                    properties. Consequently, individual
+                    microphysical processes cannot be uniquely
+                    identified from these measurements alone.
+                </p>
+
+                <p>
+                    The changing cloud boundaries also mean that
+                    different height levels were sampled at
+                    different times. Correlations are interpreted
+                    descriptively because neighbouring radar
+                    observations are spatially and temporally
+                    dependent.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- REFERENCES -->
+
+        <section class="section-divider">
+
+            <div class="text-content">
+
+                <h3>Data and references</h3>
+
+                <p>
+                    I acknowledge ACTRIS and the Finnish
+                    Meteorological Institute for providing access
+                    to the Cloudnet data products used in this
+                    exercise.
+                </p>
+
+                <ol class="references">
+
+                    <li>
+                        ACTRIS Cloudnet Data Portal.
+                        Leipzig measurement station.
+                        Categorize and Classification products,
+                        6 January 2025.
+
+                        <a href="https://cloudnet.fmi.fi/search/visualizations?site=leipzig&amp;dateFrom=2025-01-06&amp;dateTo=2025-01-06&amp;product=categorize,classification"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View observations
+                        </a>
+                    </li>
+
+                    <li>
+                        Illingworth, A. J., et al. (2007).
+                        Cloudnet.
+                        Bulletin of the American Meteorological
+                        Society, 88, 883–898.
+
+                        <a href="https://doi.org/10.1175/BAMS-88-6-883"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            DOI
+                        </a>
+                    </li>
+
+                    <li>
+                        CloudnetPy.
+                        Journal of Open Source Software (2020).
+
+                        <a href="https://doi.org/10.21105/joss.02123"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            DOI
+                        </a>
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+        <a href="#home">Back to top ↑</a>
+
+    </main>
+
+    <footer>
+        © 2026 Shagun Barkodia
+    </footer>
+
+</div>
+
+</body>
+
+</html>

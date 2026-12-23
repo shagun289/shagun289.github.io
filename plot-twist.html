@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plot Twists | Shagun Barkodia</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding-top: 10px;
+            background: #ffffff;
+            color: #000000;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        /* Black and red top rectangle */
+
+        body::before {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(
+                to right,
+                #000000 77%,
+                #961515 77%
+            );
+        }
+
+        /* Container */
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 40px;
+        }
+
+        /* Typography */
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            color: #000000;
+        }
+
+        a {
+            color: #000000;
+            text-underline-offset: 4px;
+        }
+
+        /* Header */
+
+        header {
+            padding-top: 65px;
+            padding-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            letter-spacing: -1.5px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 17px;
+        }
+
+        /* Navigation */
+
+        nav {
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #dddddd;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 32px;
+            padding: 18px 0;
+        }
+
+        nav a {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #000000;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+        }
+
+        /* Main content */
+
+        .reflections-page {
+            padding: 45px 0 60px;
+            max-width: 850px;
+        }
+
+        h2 {
+            font-size: 32px;
+            letter-spacing: -0.6px;
+            margin: 0 0 18px;
+        }
+
+        .introduction {
+            font-size: 17px;
+            margin-bottom: 40px;
+        }
+
+        /* Individual reflections */
+
+        .reflection {
+            display: grid;
+            grid-template-columns: 45px 1fr;
+            gap: 15px;
+            padding: 28px 0;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        .reflection-number {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 20px;
+            color: #961515;
+            padding-top: 1px;
+        }
+
+        .reflection h3 {
+            font-size: 22px;
+            line-height: 1.5;
+            margin: 0 0 12px;
+        }
+
+        .reflection p {
+            margin: 0;
+        }
+
+        .reflection:last-of-type {
+            border-bottom: none;
+        }
+
+        /* Closing note */
+
+        .closing-note {
+            font-style: italic;
+            font-size: 15px;
+            margin-top: 35px;
+        }
+
+        /* Footer */
+
+        footer {
+            border-top: 1px solid #dddddd;
+            padding: 25px 0 40px;
+            font-size: 13px;
+            color: #000000;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 700px) {
+
+            .container {
+                padding: 0 24px;
+            }
+
+            header {
+                padding-top: 35px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav {
+                gap: 12px 20px;
+            }
+
+            .reflections-page {
+                padding-top: 30px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .reflection {
+                grid-template-columns: 30px 1fr;
+                gap: 10px;
+            }
+
+            .reflection h3 {
+                font-size: 20px;
+            }
+
+            .reflection-number {
+                font-size: 17px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header id="home">
+
+        <h1>Shagun Barkodia</h1>
+
+        <p>
+            Environmental Sciences | Atmospheric Research
+        </p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="d-1.html">Home</a>
+
+        <a href="education.html">Education</a>
+
+        <a href="experience.html">Experience</a>
+
+        <a href="plot-twist.html" aria-current="page"> Academic Plot Twists </a>
+
+        <a href="cloud-radar.html" aria-current="page"> Cloud Radar </a>
+
+        <a href="gallery.html">Beyond Academics</a>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="reflections-page">
+
+        <h2>Plot Twists</h2>
+
+        <div class="introduction">
+
+            <p>
+                I started with a research question.
+                I now have considerably more questions,
+                a few answers, and some unsolicited
+                life lessons.
+            </p>
+
+            <p>
+                Some lessons came from reading papers.
+                Others came from staring at my screen
+                wondering where exactly things went wrong.
+                Either way, here are a few things I've
+                learnt along the way.
+            </p>
+
+        </div>
+
+
+        <!-- REFLECTION 01 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">01.</div>
+
+            <div>
+
+                <h3>
+                    Bad results are also results.
+                </h3>
+
+                <p>
+                    Not finding what you expected does not
+                    necessarily mean that your research
+                    has failed. Once you've ruled out
+                    methodological errors, an unexpected
+                    result can be just as informative
+                    as an expected one.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 02 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">02.</div>
+
+            <div>
+
+                <h3>
+                    Understand what is and isn't in your control.
+                </h3>
+
+                <p>
+                    You can correct an equation, reconsider
+                    a methodology or improve your analysis.
+                    But sometimes, the data you need simply
+                    does not exist or isn't available at
+                    the resolution you require. Recognising
+                    that distinction is important.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 03 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">03.</div>
+
+            <div>
+
+                <h3>
+                    Understand the limitations of your study.
+                    Not everything can be resolved.
+                </h3>
+
+                <p>
+                    As tempting as it is to answer every
+                    question that arises during research,
+                    not everything can be addressed within
+                    the scope of a single study. Learning
+                    where to stop is perhaps as important
+                    as knowing where to begin. Some questions
+                    are simply meant for another study.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 04 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">04.</div>
+
+            <div>
+
+                <h3>
+                    Even good results come with limitations.
+                </h3>
+
+                <p>
+                    Obtaining meaningful results does not
+                    mean that you have understood the entire
+                    problem. Being aware of the assumptions,
+                    uncertainties and limitations associated
+                    with your findings is an essential part
+                    of interpreting them.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 05 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">05.</div>
+
+            <div>
+
+                <h3>
+                    There is no running away from the literature review.
+                </h3>
+
+                <p>
+                    Trust me, I've tried. Understanding
+                    what has already been done, why it
+                    was done that way, and what remains
+                    unanswered is fundamental to figuring
+                    out what you should be doing.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 06 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">06.</div>
+
+            <div>
+
+                <h3>
+                    Even seemingly simple problems can be
+                    remarkably complicated.
+                </h3>
+
+                <p>
+                    Sometimes, answering something that
+                    initially appears as straightforward
+                    as 2 + 2 requires exploring multiple
+                    approaches, revisiting assumptions and
+                    understanding its relationship with
+                    several other problems.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- REFLECTION 07 -->
+
+        <article class="reflection">
+
+            <div class="reflection-number">07.</div>
+
+            <div>
+
+                <h3>
+                    Aspire to do extraordinary research,
+                    but don't underestimate the value
+                    of ordinary progress.
+                </h3>
+
+                <p>
+                    Not every study needs to be groundbreaking.
+                    It is wonderful to be ambitious, but
+                    ambition shouldn't come at the cost
+                    of appreciating smaller discoveries,
+                    incremental progress and the things
+                    you learn along the way.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- CLOSING NOTE -->
+
+        <p class="closing-note">
+            To be continued. Research, evidently,
+            has no shortage of plot twists.
+        </p>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Shagun Barkodia
+    </footer>
+
+</div>
+
+</body>
+</html>
