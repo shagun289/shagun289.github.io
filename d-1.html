@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -215,10 +214,134 @@
 
         }
 
+        /* Opening screen */
+        html:has(#intro[open]) { overflow: hidden; }
+
+        #intro {
+            position: fixed;
+            inset: 0;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            background: transparent;
+            color: white;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            scrollbar-width: none;
+        }
+
+        #intro::-webkit-scrollbar { display: none; }
+        #intro::backdrop { background: transparent; }
+
+        /* Extra scroll room keeps the homepage still during the reveal. */
+        #intro::after {
+            content: "";
+            display: block;
+            height: 180px;
+        }
+
+        .intro-screen {
+            position: sticky;
+            top: 0;
+            height: 100%;
+            display: grid;
+            grid-template-rows: 1fr auto 1fr;
+            justify-items: center;
+            padding: 12px 6vw;
+            background: rgba(0, 0, 0, .74);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .intro-screen p {
+            grid-row: 2;
+            margin: 0;
+            max-width: 50ch;
+            font: italic clamp(14px, 1.2vw, 16px)/1.6 Georgia, serif;
+            text-wrap: balance;
+        }
+
+        .intro-screen em { display: block; margin-top: .85em; }
+
+        #enter {
+            grid-row: 3;
+            align-self: end;
+            margin-bottom: 4vh;
+            padding: 10px;
+            background: transparent;
+            border: none;
+            color: #eee;
+            font: 11px Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+        
+        }
+        
+        .intro-aside {
+        display: block;
+        font-size: 0.65em;
+        font-style: italic;
+        opacity: 0.75;
+        margin-top: 12px;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        #enter span {
+            display: block;
+            font-size: 26px;
+            margin-top: 7px;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            #enter span { animation: drift 1.9s ease-in-out infinite alternate; }
+            @keyframes drift { to { transform: translateY(7px); } }
+        }
+
+        @media (max-height: 480px) {
+            .intro-screen p { font-size: 19px; max-width: 50ch; }
+            #enter { margin-bottom: 0; }
+            #enter span { display: inline; font-size: 18px; }
+        }
     </style>
 </head>
 
 <body>
+<dialog id="intro" aria-labelledby="welcome">
+    <div class="intro-screen">
+        <p id="welcome">
+            I’m assuming you’re tired of reading countless applications (mine included🫣).
+            So this just an attempt to keep you interested for two more minutes.<br>
+            
+            <em>You might like it. You might wonder where I found the time to do this.</em>
+            <sub>(For the record, I didn’t. I like putting in the effort.)</sub>
+        </p>
+        <button id="enter" type="button" aria-label="Enter website">
+            Scroll to explore <span aria-hidden="true">↓</span>
+        </button>
+    </div>
+</dialog>
+
 
 <div class="container">
 
@@ -243,7 +366,8 @@
 
         <a href="experience.html">Experience</a>
         <a href="plot-twist.html">Academic Plot Twists</a>
-        <a href="cloud-radar.html" aria-current="page"> Cloud Radar </a>
+        <a href="contrails-detour.html">Story Behind My Thesis</a>
+        <a href="cloud-radar.html">Cloud Radar</a>
 
         <a href="gallery.html">Beyond Academics</a>
 
@@ -427,5 +551,42 @@
 
 </div>
 
+<script>
+(() => {
+    const intro = document.getElementById("intro");
+    if (location.hash || !intro.showModal) return;
+    const key = "shagun-intro-seen";
+    try {
+        if (sessionStorage.getItem(key)) return;
+    } catch {}
+
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function finish() {
+        if (!intro.open) return;
+        intro.close();
+        try { sessionStorage.setItem(key, "yes"); } catch {}
+    }
+
+    function enter() {
+        if (reduced) finish();
+        else intro.scrollTo({ top: intro.scrollHeight, behavior: "smooth" });
+    }
+
+    intro.addEventListener("scroll", () => {
+        const distance = intro.scrollHeight - intro.clientHeight;
+        if (reduced || intro.scrollTop >= distance - 1) finish();
+        else intro.style.opacity = 1 - Math.max(0, intro.scrollTop) / distance;
+    });
+    intro.addEventListener("cancel", finish);
+    intro.addEventListener("keydown", event => {
+        if (["ArrowDown", "PageDown", "End"].includes(event.key)) {
+            event.preventDefault();
+            enter();
+        }
+    });
+    document.getElementById("enter").addEventListener("click", enter);
+    intro.showModal();
+})();
+</script>
 </body>
 </html>
